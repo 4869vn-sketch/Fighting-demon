@@ -1,0 +1,11 @@
+{
+  "name": "Fighting Demon",
+  "short_name": "FightingDemon",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0b10",
+  "theme_color": "#0b0b10",
+  "icons": []
+}
