@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <meta name="theme-color" content="#0b0b10">
+    <meta name="mobile-web-app-capable" content="yes">
     <title>Fighting Demon - Hành Trình Giải Cứu</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Press+Start+2P&family=Be+Vietnam+Pro:wght@600;800&display=swap');
@@ -3772,6 +3775,11 @@
             initMenuAtmosphere();
             requestAnimationFrame(gameLoop);
         };
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js').catch(() => {});
+            });
+        }
     </script>
 </body>
 </html>
